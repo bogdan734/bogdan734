@@ -1,4 +1,4 @@
-<img src="assets/banner.svg" width="100%" alt="Bohdan Havryliuk, founder, CEO and chief engineer at Kalorad. Our own language model, trained from scratch, now training on MareNostrum 5 with EuroHPC compute.">
+<img src="assets/banner.svg" width="100%" alt="Bohdan Havryliuk, founder, CEO and chief engineer at Kalorad. Our own language models, trained from scratch on MareNostrum 5 with EuroHPC compute.">
 
 <p>
 <a href="https://kalorad.app"><img alt="kalorad.app" src="https://img.shields.io/badge/-kalorad.app-14112A?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNjAgMTYwIj48cGF0aCBkPSJNIDEwIDgwIEEgNzAgNzAgMCAwIDEgMTUwIDgwIiBmaWxsPSJub25lIiBzdHJva2U9IiNBNzhCRkEiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjxwYXRoIGQ9Ik0gMTUwIDgwIEEgNzAgNzAgMCAwIDEgMTAgODAiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzIyRDNFRSIgc3Ryb2tlLXdpZHRoPSIxMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPHJlY3QgeD0iNTUiIHk9IjQ0IiB3aWR0aD0iMTgiIGhlaWdodD0iNzIiIHJ4PSI5IiBmaWxsPSIjRjVFRkU2Ii8%2BPHBhdGggZD0iTSA2NiA4MCBMIDExMCA0NCBNIDY2IDgwIEwgMTEwIDExNiIgc3Ryb2tlPSIjRjVFRkU2IiBzdHJva2Utd2lkdGg9IjE4IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4%3D&logoColor=E0B75A"></a>
@@ -10,15 +10,15 @@ I'm the founder, CEO and chief engineer of **[Kalorad](https://kalorad.app)**. W
 
 It's for the people who can't send their documents to a foreign vendor: banks, hospitals, ministries, law firms.
 
-<img src="assets/stats-dark.svg" width="100%" alt="10,000 H100 GPU-hours on MareNostrum 5 from EuroHPC. 1.3B active parameters, mixture of experts, training now. 6 to 41 percent fewer tokens per Ukrainian sentence than GPT-4o, Llama-3.1, Gemma-3, Mistral and Qwen3. First run: 683M parameters for $86.">
+<img src="assets/stats-dark.svg" width="100%" alt="10,000 H100 GPU-hours on MareNostrum 5 from EuroHPC. 8B parameters, dense, trained from scratch on 150B tokens, fine-tuning now. 6 to 41 percent fewer tokens per Ukrainian sentence than GPT-4o, Llama-3.1, Gemma-3, Mistral and Qwen3. First run: 683M parameters for $86.">
 
 ## How it's made
 
 <img src="assets/pipeline-dark.svg" width="100%" alt="Corpus, tokenizer, pretraining on MareNostrum 5, fine-tuning, release, your network.">
 
-**The model.** Our first full pretraining run finished in September: 683M parameters, 13.1B tokens, one GPU, $86 of compute. The production model is a mixture of experts with multi-token prediction and 1.3B active parameters. It has a fast mode and one that thinks longer. It's training now on MareNostrum 5 at the Barcelona Supercomputing Center, on 10,000 H100 hours from the EuroHPC AI Factory call. I wrote the training stack (Slurm jobs, DDP and FSDP, the Muon optimizer, torch.compile) and found the bug that had been making training 39% slower.
+**The model.** Our first full pretraining run finished in September: 683M parameters, 13.1B tokens, one GPU, $86 of compute. In October we trained two models on MareNostrum 5 at the Barcelona Supercomputing Center, on 10,000 H100 hours from the EuroHPC AI Factory call. The 1.3B mixture of experts, 60B tokens, runs the product today. The 8B dense model saw 150B tokens. On Ukrainian it matches Qwen3.5-9B-Base in bits per byte, 0.607 against 0.609, and in English it's still 13% behind. It's being fine-tuned and tested now. I wrote the training stack (Slurm jobs, FSDP, the Muon optimizer, FP8, torch.compile) and found the bug that had been making training 39% slower.
 
-**The product.** Chat and an agent that works with Google Workspace, Microsoft 365, KeyCRM, Bitrix24 and email. MCP in both directions. Add-ins for Word, Excel, PowerPoint and Outlook, an add-on for Google Workspace, desktop apps for Windows and macOS, and an OpenAI-compatible API, so anything already built for that API plugs in unchanged.
+**The product.** Chat, projects that answer from the customer's own documents, and an agent that works with Google Workspace, Microsoft 365, KeyCRM, Bitrix24 and email. MCP in both directions. Add-ins for Word, Excel, PowerPoint and Outlook, an add-on for Google Workspace, desktop apps for Windows and macOS, and OpenAI-compatible Chat Completions and Responses APIs, so anything already built for those APIs plugs in unchanged.
 
 **The team.** Three engineers: me, plus two who joined in October 2026. The code is closed. Results go to [LinkedIn](https://www.linkedin.com/in/bohdan-havryliuk-370762386) as they come, including the runs that go wrong.
 
