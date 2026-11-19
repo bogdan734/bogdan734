@@ -27,11 +27,11 @@ It's for the people who can't send their documents to a foreign vendor: banks, h
 Most client work is under NDA. These are the public pieces.
 
 <p>
+<a href="https://github.com/bogdan734/venue-cover"><img src="assets/cards/venue-cover-dark.svg" width="49%" alt="venue-cover"></a>
 <a href="https://github.com/bogdan734/eva-ai-recruiter"><img src="assets/cards/eva-ai-recruiter-dark.svg" width="49%" alt="eva-ai-recruiter"></a>
-<a href="https://github.com/bogdan734/cv-video-analytics"><img src="assets/cards/cv-video-analytics-dark.svg" width="49%" alt="cv-video-analytics"></a>
 </p>
 <p>
-<a href="https://github.com/bogdan734/twin"><img src="assets/cards/twin-dark.svg" width="49%" alt="twin"></a>
+<a href="https://github.com/bogdan734/cv-video-analytics"><img src="assets/cards/cv-video-analytics-dark.svg" width="49%" alt="cv-video-analytics"></a>
 <a href="https://github.com/bogdan734/conference-booking-api"><img src="assets/cards/conference-booking-api-dark.svg" width="49%" alt="conference-booking-api"></a>
 </p>
 <p>
@@ -39,7 +39,7 @@ Most client work is under NDA. These are the public pieces.
 <a href="https://github.com/bogdan734/Nexus"><img src="assets/cards/nexus-dark.svg" width="49%" alt="Nexus"></a>
 </p>
 <p>
-<a href="https://github.com/bogdan734/checkers-api"><img src="assets/cards/checkers-api-dark.svg" width="49%" alt="checkers-api"></a>
+<a href="https://github.com/bogdan734/checkers-chinook-api"><img src="assets/cards/checkers-api-dark.svg" width="49%" alt="checkers-api"></a>
 <a href="https://github.com/bogdan734/brain-parsers"><img src="assets/cards/brain-parsers-dark.svg" width="49%" alt="brain-parsers"></a>
 </p>
 
@@ -51,6 +51,6 @@ Most client work is under NDA. These are the public pieces.
 
 ## Before Kalorad
 
-Five years of full-stack work for private clients in C#/.NET, Python and TypeScript, two of them leading a team. In 2025 and 2026 I worked on the other side of model training: AI Trainer at Meta, then AI Training Contractor at Scale AI, reviewing and rating model output, mostly code. BSc (Hons) Artificial Intelligence, De Montfort University, First Class.
+Five years of full-stack work for private clients in C#/.NET, Python and TypeScript, two of them leading a team. In 2025 and 2026 I worked on the other side of model training: AI Trainer at Meta, then AI Training Contractor at Scale AI, reviewing and rating model output, mostly code. Now in the final year of a BSc (Hons) in Artificial Intelligence at De Montfort University, graduating in 2027.
 
 <p align="center"><a href="mailto:bohdan@kalorad.app">bohdan@kalorad.app</a> · <a href="https://kalorad.app">kalorad.app</a> · <a href="https://www.linkedin.com/in/bohdan-havryliuk-370762386">LinkedIn</a></p>
