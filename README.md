@@ -10,17 +10,17 @@ I'm the founder, CEO and chief engineer of **[Kalorad](https://kalorad.app)**. W
 
 It's for the people who can't send their documents to a foreign vendor: banks, hospitals, ministries, law firms.
 
-<img src="assets/stats-dark.svg" width="100%" alt="10,000 H100 GPU-hours on MareNostrum 5 from EuroHPC. 8B parameters, dense, trained from scratch on 150B tokens, fine-tuning now. 6 to 41 percent fewer tokens per Ukrainian sentence than GPT-4o, Llama-3.1, Gemma-3, Mistral and Qwen3. First run: 683M parameters for $86.">
+<img src="assets/stats-dark.svg" width="100%" alt="10,000 H100 GPU-hours on MareNostrum 5 from EuroHPC. 8.5B parameters, dense, trained from scratch on about 170B tokens, fine-tuning now. 5,000 A100 GPU-hours on Leonardo from EuroHPC, awarded in November 2026. First run: 683M parameters for $86.">
 
 ## How it's made
 
 <img src="assets/pipeline-dark.svg" width="100%" alt="Corpus, tokenizer, pretraining on MareNostrum 5, fine-tuning, release, your network.">
 
-**The model.** Our first full pretraining run finished in September: 683M parameters, 13.1B tokens, one GPU, $86 of compute. In October we trained two models on MareNostrum 5 at the Barcelona Supercomputing Center, on 10,000 H100 hours from the EuroHPC AI Factory call. The 1.3B mixture of experts, 60B tokens, runs the product today. The 8B dense model saw 150B tokens. On Ukrainian it matches Qwen3.5-9B-Base in bits per byte, 0.607 against 0.609, and in English it's still 13% behind. It's being fine-tuned and tested now. I wrote the training stack (Slurm jobs, FSDP, the Muon optimizer, FP8, torch.compile) and found the bug that had been making training 39% slower.
+**The model.** Our first full pretraining run finished in September: 683M parameters, 13.1B tokens, one GPU, $86 of compute. In October we trained two models on MareNostrum 5 at the Barcelona Supercomputing Center, on 10,000 H100 hours from the EuroHPC AI Factory call. The 1.3B mixture of experts, 60B tokens, runs the product today. The 8.5B dense model saw about 170B tokens: 150B in pretraining and 18B in continued training. It's being fine-tuned and tested now. In November EuroHPC awarded a second allocation, 5,000 A100 hours on Leonardo, and Kalorad joined NVIDIA Inception. I wrote the training stack (Slurm jobs, FSDP, torch.compile) and found the bug that had been making training 39% slower.
 
 **The product.** Chat, projects that answer from the customer's own documents, and an agent that works with Google Workspace, Microsoft 365, KeyCRM, Bitrix24 and email. MCP in both directions. Add-ins for Word, Excel, PowerPoint and Outlook, an add-on for Google Workspace, desktop apps for Windows and macOS, and OpenAI-compatible Chat Completions and Responses APIs, so anything already built for those APIs plugs in unchanged.
 
-**The team.** Three engineers: me, plus two who joined in October 2026. The code is closed. Results go to [LinkedIn](https://www.linkedin.com/in/bohdan-havryliuk-370762386) as they come, including the runs that go wrong.
+**The team.** Two engineers: me, plus one who joined in October 2026. The code is closed. Results go to [LinkedIn](https://www.linkedin.com/in/bohdan-havryliuk-370762386) as they come, including the runs that go wrong.
 
 ## Open work
 
