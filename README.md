@@ -29,21 +29,21 @@ Since November 2026 I also work as an AI engineer on contract at TechCom LLC (US
 Most client work is under NDA. These are the public pieces.
 
 <p>
+<a href="https://github.com/bogdan734/agent-ide"><img src="assets/cards/agent-ide-dark.svg" width="49%" alt="agent-ide"></a>
 <a href="https://github.com/bogdan734/crucible"><img src="assets/cards/crucible-dark.svg" width="49%" alt="crucible"></a>
+</p>
+<p>
 <a href="https://github.com/bogdan734/speedrun-batch-scan"><img src="assets/cards/speedrun-batch-scan-dark.svg" width="49%" alt="speedrun-batch-scan"></a>
-</p>
-<p>
 <a href="https://github.com/bogdan734/venue-cover"><img src="assets/cards/venue-cover-dark.svg" width="49%" alt="venue-cover"></a>
-<a href="https://github.com/bogdan734/eva-ai-recruiter"><img src="assets/cards/eva-ai-recruiter-dark.svg" width="49%" alt="eva-ai-recruiter"></a>
 </p>
 <p>
+<a href="https://github.com/bogdan734/eva-ai-recruiter"><img src="assets/cards/eva-ai-recruiter-dark.svg" width="49%" alt="eva-ai-recruiter"></a>
 <a href="https://github.com/bogdan734/cv-video-analytics"><img src="assets/cards/cv-video-analytics-dark.svg" width="49%" alt="cv-video-analytics"></a>
-<a href="https://github.com/bogdan734/conference-booking-api"><img src="assets/cards/conference-booking-api-dark.svg" width="49%" alt="conference-booking-api"></a>
 </p>
 
 **Smaller experiments**, each with its numbers in the README: [retrieval-lab](https://github.com/bogdan734/retrieval-lab), [merge-lab](https://github.com/bogdan734/merge-lab), [mix-law-lab](https://github.com/bogdan734/mix-law-lab), [lr-schedules-lab](https://github.com/bogdan734/lr-schedules-lab), [kv-cache-lab](https://github.com/bogdan734/kv-cache-lab), [evalstats](https://github.com/bogdan734/evalstats), [bf16-lost-updates](https://github.com/bogdan734/bf16-lost-updates), [uk-tokenizer-bench](https://github.com/bogdan734/uk-tokenizer-bench), [agent-harness-eval](https://github.com/bogdan734/agent-harness-eval), [ledger](https://github.com/bogdan734/ledger).
 
-**Also:** [Nexus](https://github.com/bogdan734/Nexus), [dzencode-comments](https://github.com/bogdan734/dzencode-comments), [checkers-api](https://github.com/bogdan734/checkers-chinook-api), [brain-parsers](https://github.com/bogdan734/brain-parsers).
+**Also:** [conference-booking-api](https://github.com/bogdan734/conference-booking-api), [Nexus](https://github.com/bogdan734/Nexus), [dzencode-comments](https://github.com/bogdan734/dzencode-comments), [checkers-api](https://github.com/bogdan734/checkers-chinook-api), [brain-parsers](https://github.com/bogdan734/brain-parsers).
 
 ## Toolbox
 
